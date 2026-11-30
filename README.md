@@ -1,6 +1,6 @@
 # 🏋️‍♂️ FitMentor AI — Real-Time AI Gym Coach
  
-**Live App:** [https://fitmentor-ai.vercel.app/](https://fitmentor-ai.vercel.app/)
+**Live App:** [https://fitmentor-ai-zeta.vercel.app/](https://fitmentor-ai-zeta.vercel.app/)
 
 A real-time, browser-based AI gym coaching application built with **Streamlit**, **MediaPipe Pose Landmarker**, **Streamlit WebRTC**, **Groq LLM**, and **gTTS**—tracking reps, sets, joint angles, and form cues live on camera with English and Hindi voice coaching.
 
